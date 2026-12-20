@@ -84,6 +84,7 @@ h3 { font-size:clamp(25px,3vw,40px); letter-spacing:-.055em; line-height:1.15 }
 .mock-flow span { background:#dce4ff; border-radius:5px; padding:5px 7px }.mock-flow b { color:var(--blue) }
 .visual-caption { position:absolute; bottom:14px; right:16px; font-size:9px; letter-spacing:.16em; font-weight:800; color:#d7e1ff }
 .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px }
+.hobbies { grid-column:1 / -1 }
 .info-card { border:1px solid var(--line); background:#fffefa; border-radius:20px; padding:clamp(23px,3vw,40px) }
 .card-icon { display:grid; place-items:center; width:43px; height:43px; border-radius:11px; background:#e5e9ff; color:var(--blue); font-weight:800; font-size:23px; margin-bottom:16px }
 .info-card h3 { font-size:30px; margin-bottom:8px }
