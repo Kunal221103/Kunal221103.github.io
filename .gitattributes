@@ -1,0 +1,6 @@
+*.pdf binary
+*.webp binary
+*.svg text
+*.html text
+*.css text
+*.js text
